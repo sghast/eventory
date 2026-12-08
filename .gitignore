@@ -1,0 +1,18 @@
+# dependencias
+node_modules/
+
+# variables de entorno
+.env
+.env.*
+
+# permitir plantillas de configuración sin secretos
+!.env.example
+
+# archivos de registro
+*.log
+npm-debug.log*
+
+# archivos del sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
