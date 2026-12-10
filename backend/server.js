@@ -1,9 +1,8 @@
+import 'dotenv/config'
 import express from 'express'
 import cors from 'cors'
-import dotenv from 'dotenv'
 import conectarDB from './src/config/db.js'
-
-dotenv.config()
+import authRoutes from './src/routes/authRoutes.js'
 
 const app = express()
 
@@ -16,6 +15,8 @@ app.get('/api/health', (req, res) => {
         mensaje: 'Servidor de EVENTORY funcionando correctamente'
     })
 })
+
+app.use('/api/auth', authRoutes)
 
 const iniciarServidor = async () => {
     await conectarDB()
