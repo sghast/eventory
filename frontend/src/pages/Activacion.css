@@ -1,0 +1,78 @@
+.activacion-card {
+  text-align: center;
+}
+
+.activacion-icono {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  margin: 0 auto 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+}
+
+.activacion-icono-cargando {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: var(--color-blue);
+}
+
+.activacion-icono-exito {
+  border-color: #99f6e4;
+  background: #f0fdfa;
+  color: var(--color-teal);
+}
+
+.activacion-icono-error {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.activacion-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid #bfdbfe;
+  border-top-color: var(--color-blue);
+  border-radius: 50%;
+  animation: activacion-girar 750ms linear infinite;
+}
+
+.activacion-card .auth-eyebrow {
+  margin-bottom: 8px;
+}
+
+.activacion-card .auth-title {
+  font-size: clamp(24px, 5vw, 30px);
+}
+
+.activacion-mensaje {
+  margin: 16px 0 0;
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.activacion-exito {
+  color: #0f766e;
+}
+
+.activacion-error {
+  padding: 12px 14px;
+  border: 1px solid #fecaca;
+  border-radius: 11px;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.activacion-enlace {
+  width: 100%;
+  margin-top: 24px;
+}
+
+@keyframes activacion-girar {
+  to {
+    transform: rotate(360deg);
+  }
+}

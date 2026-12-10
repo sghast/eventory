@@ -1,0 +1,83 @@
+.correo-card {
+  text-align: center;
+}
+
+.correo-icono {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  margin: 0 auto 24px;
+  border: 1px solid #bfdbfe;
+  border-radius: 22px;
+  background: #eff6ff;
+  color: var(--color-blue);
+}
+
+.correo-card .auth-eyebrow {
+  margin-bottom: 8px;
+}
+
+.correo-card .auth-title {
+  font-size: clamp(25px, 5vw, 32px);
+}
+
+.correo-intro,
+.correo-instrucciones {
+  color: var(--color-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.correo-intro {
+  margin: 20px 0 10px;
+}
+
+.correo-email {
+  display: block;
+  padding: 13px 16px;
+  overflow-wrap: anywhere;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  background: #f8fbff;
+  color: var(--color-navy);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.correo-instrucciones {
+  margin: 18px 0 0;
+}
+
+.correo-nota {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 13px 14px;
+  border: 1px solid #ccfbf1;
+  border-radius: 12px;
+  background: #f0fdfa;
+  color: #475569;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.correo-nota span {
+  display: grid;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ccfbf1;
+  color: #0f766e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.correo-enlace {
+  width: 100%;
+  margin-top: 24px;
+}
