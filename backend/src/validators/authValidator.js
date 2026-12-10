@@ -34,3 +34,13 @@ export const registroSchema = z.object({
         path: ['confirmPassword']
     }
 )
+
+export const loginSchema = z.object({
+    email: z.string()
+        .trim()
+        .email('El correo electrónico no es válido')
+        .toLowerCase(),
+
+    password: z.string()
+        .min(1, 'La contraseña es obligatoria')
+})
