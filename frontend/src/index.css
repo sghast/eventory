@@ -1,20 +1,30 @@
 :root {
-  font-family: 'Inter', 'Segoe UI', sans-serif;
-  color: #1e293b;
-  background: #f1f5f9;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  color: #080326;
+  background: #f6f5f9;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --color-navy: #172554;
-  --color-blue: #2563eb;
-  --color-teal: #0d9488;
-  --color-background: #f1f5f9;
-  --color-text: #1e293b;
-  --color-muted: #64748b;
-  --color-border: #e2e8f0;
-  --shadow-card: 0 24px 60px -32px rgba(23, 37, 84, 0.3);
+  --color-background: #2813a3;
+  --color-white: #ffffff;
+  --color-text: #080326;
+  --color-text-secondary: #0b055c;
+  --color-muted: #5f5b78;
+  --color-primary: #3c19db;
+  --color-primary-hover: #3117c2;
+  --color-primary-dark: #2813a3;
+  --color-accent: #9826fc;
+  --color-accent-intense: #631ffb;
+  --color-deep: #150b71;
+  --color-border: #dedbe9;
+  --color-border-focus: #9826fc;
+  --shadow-card:
+    0 0 0 2px rgba(152, 38, 252, 0.62),
+    0 0 42px rgba(152, 38, 252, 0.82),
+    0 34px 90px -18px rgba(219, 43, 243, 0.78),
+    0 65px 150px -35px rgba(152, 38, 252, 0.62);
 }
 
 * {
@@ -25,10 +35,12 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
+  background: var(--color-background);
 }
 
 button,
-input {
+input,
+textarea {
   font: inherit;
 }
 
@@ -50,15 +62,29 @@ a {
   overflow: hidden;
   padding: 48px 24px;
   background:
-    radial-gradient(ellipse at 12% 12%, rgba(37, 99, 235, 0.08), transparent 34%),
-    radial-gradient(ellipse at 88% 90%, rgba(13, 148, 136, 0.08), transparent 32%),
+    radial-gradient(ellipse at 12% 12%, rgba(152, 38, 252, 0.11), transparent 34%),
+    radial-gradient(ellipse at 88% 90%, rgba(60, 25, 219, 0.10), transparent 32%),
     var(--color-background);
 }
 
+.auth-page::before {
+  position: absolute;
+  z-index: -1;
+  inset: -34%;
+  content: '';
+  background:
+    radial-gradient(ellipse at 50% 50%, transparent 18%, rgba(152, 38, 252, 0.92) 42%, rgba(40, 19, 163, 0.62) 54%, transparent 72%),
+    radial-gradient(ellipse at 50% 50%, rgba(152, 38, 252, 0.58), transparent 58%);
+  filter: blur(34px);
+  transform: scale(1.18);
+}
+
 .auth-card {
+  position: relative;
+  z-index: 1;
   width: min(100%, 520px);
   padding: 44px;
-  border: 1px solid rgba(226, 232, 240, 0.9);
+  border: 1px solid rgba(222, 219, 233, 0.92);
   border-radius: 24px;
   background: #fff;
   box-shadow: var(--shadow-card);
@@ -70,10 +96,18 @@ a {
   justify-content: center;
   gap: 10px;
   margin-bottom: 30px;
-  color: var(--color-navy);
+  color: var(--color-deep);
   font-size: 15px;
   font-weight: 750;
   letter-spacing: 0.08em;
+}
+
+.auth-logo {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
 }
 
 .auth-brand-mark {
@@ -82,14 +116,14 @@ a {
   height: 34px;
   place-items: center;
   border-radius: 11px;
-  background: linear-gradient(145deg, var(--color-blue), #1d4ed8);
+  background: linear-gradient(145deg, var(--color-accent-intense), var(--color-primary));
   color: #fff;
-  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.22);
+  box-shadow: 0 5px 12px rgba(60, 25, 219, 0.24);
 }
 
 .auth-eyebrow {
   margin: 0 0 8px;
-  color: var(--color-teal);
+  color: var(--color-accent-intense);
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -99,7 +133,7 @@ a {
 
 .auth-title {
   margin: 0;
-  color: var(--color-navy);
+  color: var(--color-text);
   font-size: clamp(26px, 4vw, 32px);
   font-weight: 750;
   letter-spacing: -0.035em;
@@ -123,8 +157,8 @@ a {
   padding: 12px 22px;
   border: 0;
   border-radius: 12px;
-  background: linear-gradient(105deg, var(--color-blue), #1d4ed8);
-  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.2);
+  background: linear-gradient(105deg, var(--color-primary), var(--color-primary-hover));
+  box-shadow: 0 8px 18px rgba(60, 25, 219, 0.22);
   color: #fff;
   font-size: 15px;
   font-weight: 650;
@@ -135,12 +169,12 @@ a {
 
 .auth-action:hover {
   transform: translateY(-1px);
-  box-shadow: 0 11px 22px rgba(37, 99, 235, 0.26);
+  box-shadow: 0 11px 22px rgba(49, 23, 194, 0.28);
 }
 
 .auth-action:focus-visible,
 .auth-card a:focus-visible {
-  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline: 3px solid rgba(152, 38, 252, 0.32);
   outline-offset: 3px;
 }
 
@@ -152,6 +186,10 @@ a {
   .auth-card {
     padding: 32px 24px;
     border-radius: 20px;
+  }
+
+  .auth-logo {
+    width: 210px;
   }
 }
 

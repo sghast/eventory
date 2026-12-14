@@ -43,15 +43,15 @@ function Dashboard() {
 
   if (cargando) {
     return (
-      <main className="dashboard-container">
+      <main className="auth-page dashboard-container">
         <p className="dashboard-cargando" role="status">Cargando...</p>
       </main>
     )
   }
 
   return (
-    <main className="dashboard-container">
-      <section className="dashboard-card">
+    <main className="auth-page dashboard-container">
+      <section className="auth-card dashboard-card">
         <h1>Bienvenido a EVENTORY</h1>
         <p>Has iniciado sesión correctamente.</p>
 

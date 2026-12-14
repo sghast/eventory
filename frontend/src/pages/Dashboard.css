@@ -1,59 +1,86 @@
 .dashboard-container {
+  position: relative;
+  isolation: isolate;
   min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 24px;
-  background: #f1f5f9;
+  overflow: hidden;
+  background: var(--color-background);
 }
 
 .dashboard-card {
+  position: relative;
+  z-index: 1;
   width: 100%;
   max-width: 550px;
-  padding: 40px;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(23, 37, 84, 0.08);
+  padding: 44px;
+  background: var(--color-white);
+  border: 1px solid rgba(222, 219, 233, 0.92);
+  border-radius: 24px;
+  box-shadow: var(--shadow-card);
 }
 
 .dashboard-card h1 {
-  color: #172554;
+  color: var(--color-text);
   margin-bottom: 10px;
 }
 
 .dashboard-card > p {
-  color: #64748b;
+  color: var(--color-muted);
 }
 
 .dashboard-datos {
   margin: 28px 0;
-  padding: 20px;
-  background: #f8fafc;
-  border-radius: 10px;
+  padding: 22px;
+  background: rgba(60, 25, 219, 0.045);
+  border: 1px solid rgba(60, 25, 219, 0.10);
+  border-radius: 14px;
 }
 
 .dashboard-datos p {
   margin: 10px 0;
-  color: #334155;
+  color: var(--color-text-secondary);
 }
 
 .dashboard-card button {
   width: 100%;
-  padding: 13px;
+  min-height: 48px;
+  padding: 12px 22px;
   border: none;
-  border-radius: 8px;
-  background: #2563eb;
+  border-radius: 12px;
+  background: linear-gradient(105deg, var(--color-primary), var(--color-primary-hover));
+  box-shadow: 0 8px 18px rgba(60, 25, 219, 0.22);
   color: white;
   font-weight: 600;
   cursor: pointer;
 }
 
 .dashboard-card button:hover {
-  background: #1d4ed8;
+  transform: translateY(-1px);
+  background: var(--color-primary-hover);
+  box-shadow: 0 11px 22px rgba(49, 23, 194, 0.28);
+}
+
+.dashboard-card button:focus-visible {
+  outline: 3px solid rgba(152, 38, 252, 0.32);
+  outline-offset: 3px;
 }
 
 .dashboard-error {
-  color: #dc2626 !important;
+  color: #b42318 !important;
   margin-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+  .dashboard-container {
+    padding: 24px 16px;
+  }
+
+  .dashboard-card {
+    padding: 32px 24px;
+    border-radius: 20px;
+  }
 }
