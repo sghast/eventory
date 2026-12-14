@@ -4,6 +4,7 @@ import { z } from 'zod'
 import { Link, useNavigate } from 'react-router-dom'
 import { useState } from 'react'
 import api from '../services/api'
+import logoLetras from '../assets/logo_letras_eventory.png'
 import './Registro.css'
 
 const registroSchema = z.object({
@@ -56,21 +57,16 @@ function Registro() {
     return (
         <main className="auth-page registro-container">
             <form className="auth-card registro-card" onSubmit={handleSubmit(registrar)}>
-                <div className="auth-brand" aria-label="EVENTORY">
-                    <span className="auth-brand-mark" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
-                            <path d="M4 7.5 12 3l8 4.5v9L12 21l-8-4.5v-9Z" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
-                            <circle cx="12" cy="12" r="3" stroke="currentColor" strokeWidth="1.7" />
-                            <path d="m6.3 6.2 3.2 3.2m8.2-3.2-3.1 3.2m-5 5.2-3.3 3.2m8.3-3.2 3.2 3.2" stroke="currentColor" strokeWidth="1.5" />
-                        </svg>
-                    </span>
-                    EVENTORY
-                </div>
+                <img
+                    className="auth-logo registro-logo"
+                    src={logoLetras}
+                    alt="EVENTORY"
+                />
 
                 <p className="auth-eyebrow">Tus recuerdos, juntos</p>
-                <h1 className="auth-title">Únete a EVENTORY</h1>
+                <h1 className="auth-title">Únete a nosotros</h1>
                 <p className="auth-description">
-                    Crea tu cuenta y comparte los mejores momentos.
+                    Crea tu cuenta y comparte los mejores momentos
                 </p>
 
                 <div className="registro-campos">

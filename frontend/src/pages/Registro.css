@@ -1,9 +1,9 @@
 .registro-card {
-  width: min(100%, 680px);
+  width: min(100%, 700px);
 }
 
-.registro-card .auth-brand {
-  margin-bottom: 24px;
+.registro-logo {
+  margin: 0 auto 24px;
 }
 
 .registro-card .auth-description {
@@ -24,7 +24,7 @@
 }
 
 .registro-campo label {
-  color: #334155;
+  color: var(--color-text-secondary);
   font-size: 13px;
   font-weight: 650;
 }
@@ -42,31 +42,31 @@
 }
 
 .registro-campo input::placeholder {
-  color: #94a3b8;
+  color: #85809a;
 }
 
 .registro-campo input:hover {
-  border-color: #cbd5e1;
+  border-color: #bcb7d1;
 }
 
 .registro-campo input:focus {
-  border-color: var(--color-blue);
+  border-color: var(--color-border-focus);
   outline: none;
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.13);
+  box-shadow: 0 0 0 3px rgba(152, 38, 252, 0.13);
 }
 
 .registro-campo input[aria-invalid='true'] {
-  border-color: #dc2626;
-  background: #fffafa;
+  border-color: #b42318;
+  background: #fff8f7;
 }
 
 .registro-campo input[aria-invalid='true']:focus {
-  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+  box-shadow: 0 0 0 3px rgba(180, 35, 24, 0.12);
 }
 
 .registro-campo span,
 .registro-error-servidor {
-  color: #b91c1c;
+  color: #b42318;
   font-size: 12px;
   line-height: 1.45;
 }
@@ -74,9 +74,9 @@
 .registro-error-servidor {
   margin: 20px 0 0;
   padding: 11px 13px;
-  border: 1px solid #fecaca;
+  border: 1px solid #f0bbb5;
   border-radius: 10px;
-  background: #fef2f2;
+  background: #fff5f3;
   font-size: 13px;
 }
 
@@ -88,7 +88,7 @@
 
 .registro-submit:disabled {
   transform: none;
-  background: #94a3b8;
+  background: #918ba6;
   box-shadow: none;
   cursor: wait;
 }
@@ -111,7 +111,7 @@
 }
 
 .registro-login a {
-  color: var(--color-blue);
+  color: var(--color-accent-intense);
   font-weight: 650;
   text-decoration: none;
 }

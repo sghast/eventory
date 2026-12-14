@@ -13,28 +13,28 @@
 }
 
 .activacion-icono-cargando {
-  border-color: #bfdbfe;
-  background: #eff6ff;
-  color: var(--color-blue);
+  border-color: rgba(152, 38, 252, 0.24);
+  background: rgba(152, 38, 252, 0.09);
+  color: var(--color-accent-intense);
 }
 
 .activacion-icono-exito {
-  border-color: #99f6e4;
-  background: #f0fdfa;
-  color: var(--color-teal);
+  border-color: rgba(60, 25, 219, 0.24);
+  background: rgba(60, 25, 219, 0.08);
+  color: var(--color-primary);
 }
 
 .activacion-icono-error {
-  border-color: #fecaca;
-  background: #fef2f2;
-  color: #dc2626;
+  border-color: #f0bbb5;
+  background: #fff5f3;
+  color: #b42318;
 }
 
 .activacion-spinner {
   width: 28px;
   height: 28px;
-  border: 3px solid #bfdbfe;
-  border-top-color: var(--color-blue);
+  border: 3px solid rgba(152, 38, 252, 0.18);
+  border-top-color: var(--color-accent-intense);
   border-radius: 50%;
   animation: activacion-girar 750ms linear infinite;
 }
@@ -55,15 +55,15 @@
 }
 
 .activacion-exito {
-  color: #0f766e;
+  color: var(--color-primary-dark);
 }
 
 .activacion-error {
   padding: 12px 14px;
-  border: 1px solid #fecaca;
+  border: 1px solid #f0bbb5;
   border-radius: 11px;
-  background: #fef2f2;
-  color: #b91c1c;
+  background: #fff5f3;
+  color: #b42318;
 }
 
 .activacion-enlace {

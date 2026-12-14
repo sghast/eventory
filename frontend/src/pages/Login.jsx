@@ -1,3 +1,4 @@
+
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
@@ -5,6 +6,7 @@ import { useNavigate, Link } from 'react-router-dom'
 import { useState } from 'react'
 import api from '../services/api'
 import useAuthStore from '../store/authStore'
+import logoLetras from '../assets/logo_letras_eventory.png'
 import './Login.css'
 
 const loginSchema = z.object({
@@ -50,10 +52,15 @@ function Login() {
     }
 
     return (
-        <main className="login-container">
-            <form className="login-card" onSubmit={handleSubmit(ingresar)}>
-                <h1>Bienvenido a EVENTORY</h1>
-                <p>Ingresa a tu cuenta para continuar.</p>
+        <main className="auth-page login-container">
+            <form className="auth-card login-card" onSubmit={handleSubmit(ingresar)}>
+                <img
+                    className="auth-logo login-logo"
+                    src={logoLetras}
+                    alt="EVENTORY"
+                />
+                <h1>Te damos la bienvenida</h1>
+                <p>Ingresa a tu cuenta para continuar</p>
 
                 <div className="login-campo">
                     <label htmlFor="email">Correo electrónico</label>
