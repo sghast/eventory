@@ -1,0 +1,28 @@
+{
+  "name": "eventory",
+  "version": "1.0.0",
+  "description": "Sistema web para el registro y autenticación de usuarios de EVENTORY, una plataforma orientada a compartir fotografías de eventos.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently --kill-others-on-fail --names backend,frontend --prefix-colors blueBright,greenBright \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sghast/eventory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sghast/eventory/issues"
+  },
+  "homepage": "https://github.com/sghast/eventory#readme",
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
